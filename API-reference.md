@@ -1,7 +1,7 @@
 pick
 ----
 
-**pick(data, predicate=None, *, collections=True, dict_keys=False, strings=False, bytes_like=False)**
+__pick(data, predicate=None, *, collections=True, dict_keys=False, strings=False, bytes_like=False)__
 
 Pick objects from ``data`` based on ``predicate``.
 
