@@ -1,3 +1,4 @@
+
 pick
 ----
 
@@ -32,7 +33,7 @@ by the recursive algorithm. This can be changed by passing
 Predicate
 ---------
 
-*Predicate(func=None, *, suppressed_errors=(TypeError, ValueError, LookupError, AttributeError))*
+__Predicate(func=None, *, suppressed_errors=(TypeError, ValueError, LookupError, AttributeError))__
 
 Decorator wrapping a function in a predicate object.
 
@@ -49,7 +50,7 @@ argument to the ``pick`` function.
 is_type
 -------
 
-*is_type(type_or_types)*
+__is_type(type_or_types)__
 
 Predicate factory. Return a predicate that returns True if
 object is an instance of specified type(s).
@@ -59,7 +60,7 @@ object is an instance of specified type(s).
 no_error
 --------
 
-*no_error(func)*
+__no_error(func)__
 
 Predicate factory. Return a predicate that returns True if ``func``
 can be applied on object without an exception being raised,
@@ -68,7 +69,7 @@ False otherwise.
 values_for_key
 --------------
 
-*values_for_key(data, key)*
+__values_for_key(data, key)__
 
 Pick values associated with a specific key.
 
@@ -79,7 +80,7 @@ keys.
 max_depth
 ---------
 
-*max_depth(data)*
+__max_depth(data)__
 
 Return maximum nested depth of ``data``.
 
