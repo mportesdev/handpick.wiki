@@ -1,6 +1,6 @@
-## pick
+# pick
 
-### pick(data, predicate=None, *, collections=True, dict_keys=False, strings=False, bytes_like=False)
+*__pick(data, predicate=None, *, collections=True, dict_keys=False, strings=False, bytes_like=False)__*
 
 Pick objects from `data` based on `predicate`.
 
@@ -28,9 +28,9 @@ treated as collections of other objects and therefore not iterated
 by the recursive algorithm. This can be changed by passing
 `bytes_like=True`.
 
-## Predicate
+# Predicate
 
-### Predicate(func=None, *, suppressed_errors=(TypeError, ValueError, LookupError, AttributeError))
+*__Predicate(func=None, *, suppressed_errors=(TypeError, ValueError, LookupError, AttributeError))__*
 
 Decorator wrapping a function in a predicate object.
 
@@ -44,26 +44,26 @@ will be suppressed by the predicate.
 Predicate objects are intended to be used as the `predicate`
 argument to the `pick` function.
 
-## is_type
+# is_type
 
-### is_type(type_or_types)
+*__is_type(type_or_types)__*
 
 Predicate factory. Return a predicate that returns True if
 object is an instance of specified type(s).
 
 `type_or_types` must be a type or tuple of types.
 
-## no_error
+# no_error
 
-### no_error(func)
+*__no_error(func)__*
 
 Predicate factory. Return a predicate that returns True if `func`
 can be applied on object without an exception being raised,
 False otherwise.
 
-## values_for_key
+# values_for_key
 
-### values_for_key(data, key)
+*__values_for_key(data, key)__*
 
 Pick values associated with a specific key.
 
@@ -71,9 +71,9 @@ Traverse `data` recursively and yield a sequence of dictionary
 values that are mapped to `key`. `key` may be a list of multiple
 keys.
 
-## max_depth
+# max_depth
 
-### max_depth(data)
+*__max_depth(data)__*
 
 Return maximum nested depth of `data`.
 
